@@ -22,3 +22,25 @@
 
 ### Uso de IA en esta parte:
 - Diseño del README y explicación de Can Sleep y utilidad en el programa.
+
+
+# PARTE 2
+
+**Archivo a abrir:** juego.tscn. Abre el proyecto en Godot, abre esa escena y pulsa **F6**.
+
+**Cómo se juega:** controlas una caja y hay que llevarla hasta la zona verde del otro lado de la rampa. En el camino hay un péndulo que la lanza hacia atrás y dos pelotas rojas que caen del cielo y rebotan sin parar si te tocan, pierdes.
+- A / D o flechas: mover la caja
+- Espacio: saltar 
+- R: reiniciar
+
+**Ajustes de física que usé:**
+- **Fricción:** suelo 0,8 y caja 0,6, para que la caja avance con control y pueda subir la rampa.
+- **Rebote:** caja 0,3 y péndulo 0,5. Las pelotas que matan tienen Bounce 1,0 y fricción 0 para que reboten una y otra vez sin perder altura.
+- **Punto de giro:** el péndulo cuelga con un PinJoint2D de un soporte fijo, lo bastante largo para rozar el suelo y obligar a esquivarlo.
+- **Can Sleep desactivado** en la caja, el péndulo y las pelotas, para que nunca se queden dormidos mientras se juega.
+
+### ¿Dónde usaría uno de estos ajustes en mi juego?
+En mi juego añadiría, en un nivel, una zona donde van cayendo piedras que rebotan en el suelo y vuelven a subir. Usaría un Bounce alto en las piedras para que no se paren nunca. La luciérnaga en este nivel tendrá que derrotar a los enemigos a la vez que esquiva dicho obstaculo.
+
+### Uso de IA en esta parte:
+- Diseño del README, corrección ortográfica y diseño para el programa del juego.
